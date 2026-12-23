@@ -1,6 +1,6 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" uid="uid://ctmk0nc32gh06" path="res://src/ui/screens/PauseOverlay.gd" id="0_script"]
+[ext_resource type="Script" uid="uid://j6n684umhux0" path="res://src/ui/screens/PauseOverlay.gd" id="0_script"]
 
 [ext_resource type="PackedScene" path="res://src/ui/components/InputHints.tscn" id="1_wrvla"]
 [ext_resource type="Script" path="res://src/ui/components/InputHints.gd" id="2_1vqdk"]

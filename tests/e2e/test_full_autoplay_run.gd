@@ -124,7 +124,7 @@ func _drive_autoplay_loop() -> void:
 
 		gut.p("[E2E] Autoplay step %d: %s -> %s (%s)" % [step, current_id, next_node["id"], next_node.get("type", "?")])
 
-		var is_first_clear: bool = RunManager.complete_node_visit(edge)
+		var is_first_clear: bool = RunManager.complete_node_visit(edge)["is_first_clear"]
 
 		# Simulate the RewardOverlay: on the first clear of any node, pick the
 		# best available reward from the loot pool and apply it automatically.

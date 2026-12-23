@@ -107,12 +107,12 @@ func test_complete_node_visit() -> void:
 	assert_false(edge.is_empty(), "should find an edge from hub")
 	var dest_id: String = edge.to
 	
-	var first_clear: bool = RunManager.complete_node_visit(edge)
+	var first_clear: bool = RunManager.complete_node_visit(edge)["is_first_clear"]
 	assert_true(first_clear, "first visit should return true")
 	assert_eq(run.currentNodeId, dest_id, "should advance to destination")
 	assert_has(run.visitedNodeIds, dest_id, "should add to visited")
 	
-	var second_clear: bool = RunManager.complete_node_visit(edge)
+	var second_clear: bool = RunManager.complete_node_visit(edge)["is_first_clear"]
 	assert_false(second_clear, "second visit should return false")
 
 func test_get_total_system_mass_base() -> void:
@@ -202,7 +202,7 @@ func test_quest_completion_on_node_visit() -> void:
 	var gold_before: int = run.gold
 	watch_signals(SignalBus)
 
-	RunManager.complete_node_visit(edge)
+	RunManager.complete_node_visit(edge)["is_first_clear"]
 
 	# Quest should be cleared and gold awarded
 	assert_true(RunManager.active_quest.is_empty(), "active_quest should be cleared on delivery")

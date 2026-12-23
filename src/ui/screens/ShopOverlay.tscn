@@ -1,6 +1,6 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" uid="uid://bxr1q2ghvq3cx" path="res://src/ui/screens/ShopOverlay.gd" id="0_script"]
+[ext_resource type="Script" uid="uid://bpb21n4n6kxil" path="res://src/ui/screens/ShopOverlay.gd" id="0_script"]
 
 [ext_resource type="PackedScene" path="res://src/ui/components/InputHints.tscn" id="1_0o0lo"]
 [ext_resource type="Script" path="res://src/ui/components/InputHints.gd" id="2_dc8j8"]

@@ -1,6 +1,6 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" uid="uid://btyfeak3uk4sf" path="res://src/ui/screens/SaveSelectionScene.gd" id="0_script"]
+[ext_resource type="Script" uid="uid://5ret3l8hx87c" path="res://src/ui/screens/SaveSelectionScene.gd" id="0_script"]
 [ext_resource type="PackedScene" path="res://src/ui/components/InputHints.tscn" id="1_fb2oy"]
 [ext_resource type="Script" path="res://src/ui/components/InputHints.gd" id="2_efrfo"]
 [ext_resource type="PackedScene" path="res://src/ui/components/ControllerGlyph.tscn" id="3_8mrx1"]

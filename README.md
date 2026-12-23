@@ -1,6 +1,6 @@
 # Spokes (Godot)
 
-**Spokes** is a 2D roguelike cycling simulator built in **Godot 4.6**. It is a port of a Phaser/TypeScript project, enhanced with deeper physics, modular components, and a domain-driven architecture.
+**Spokes** is a 2D roguelike cycling simulator built in **Godot 4.8**. It is a port of a Phaser/TypeScript project, enhanced with deeper physics, modular components, and a domain-driven architecture.
 
 The player controls a cyclist navigating a procedurally generated "Hub-and-Spoke" map, interfacing with real-world indoor cycling trainers via Bluetooth (FTMS).
 
@@ -19,7 +19,7 @@ The player controls a cyclist navigating a procedurally generated "Hub-and-Spoke
 
 ## 🛠 Technology Stack
 
--   **Engine**: Godot 4.6 (GDScript)
+-   **Engine**: Godot 4.8 (GDScript)
 -   **Language**: Strict Static Typing GDScript 2.0
 -   **Testing**: GUT (Godot Unit Test) Framework
 -   **Export Targets**: Web (via JavaScriptBridge for Bluetooth) and Mobile/Desktop
@@ -38,7 +38,7 @@ The project follows a Domain-Driven Design (DDD) inspired structure:
 ## 🏁 Getting Started
 
 ### Prerequisites
--   Godot Engine 4.6+
+-   Godot Engine 4.8+
 
 ### Running the Project
 1.  Clone the repository.

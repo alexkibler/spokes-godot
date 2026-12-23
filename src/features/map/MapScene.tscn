@@ -1,6 +1,6 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" uid="uid://gtfq1w1h4jmf" path="res://src/features/map/MapScene.gd" id="0_script"]
+[ext_resource type="Script" uid="uid://dgngrms6axclf" path="res://src/features/map/MapScene.gd" id="0_script"]
 [ext_resource type="PackedScene" path="res://src/ui/components/MapHUD.tscn" id="2_h2h2h"]
 [ext_resource type="PackedScene" path="res://src/ui/components/InputHints.tscn" id="2_hf7tp"]
 [ext_resource type="Script" path="res://src/ui/components/InputHints.gd" id="3_afi5c"]

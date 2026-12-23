@@ -3,7 +3,7 @@
 Project instructions and conventions for Claude Code.
 
 ## Project Overview
-**Spokes** is a 2D Roguelike Cycling Simulator in Godot 4.6. It interfaces with smart trainers (Bluetooth FTMS) and features realistic physics and procedural map generation.
+**Spokes** is a 2D Roguelike Cycling Simulator in Godot 4.8. It interfaces with smart trainers (Bluetooth FTMS) and features realistic physics and procedural map generation.
 
 ## Build & Test Commands
 - **Run Game**: Open `project.godot` and press F5.
